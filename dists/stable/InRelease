@@ -9,41 +9,41 @@ Codename: ios
 Components: main
 Description: 个人插件源，我的自定义插件和搬运插件，以及Procursus和Bingner的旧版rootful源的镜像
  Personal repo, containing my custom tweaks, ported tweaks, and mirrors of historic rootful Procursus and Bingner repositories.
-Date: Tue, 01 Dec 2026 22:11:12 +0000
+Date: Thu, 03 Dec 2026 03:24:02 +0000
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 MD5Sum:
  8ccd0eecbab8e02dc61f1e3f9cabc3e2 586 main/binary-iphoneos-arm/Packages
- c32b70b363bfa75388bde46fb6bf29af 418 main/binary-iphoneos-arm/Packages.gz
+ 2bc3bf6300abaad3c53216e78ecce8fb 418 main/binary-iphoneos-arm/Packages.gz
  ad394927501fda7b4181e9d3ed123922 451 main/binary-iphoneos-arm/Packages.bz2
  36fd4768581ac03d80f18c0bc1816aec 6948 main/binary-iphoneos-arm64/Packages
- a19018b9f1e8ab91d1955c0eb4ea48f2 2105 main/binary-iphoneos-arm64/Packages.gz
+ eb76026f74076a7febb6de0f807b5093 2105 main/binary-iphoneos-arm64/Packages.gz
  a399f4dbba0a739ee5e713b373f277f3 2129 main/binary-iphoneos-arm64/Packages.bz2
  02595d0f09de5a5d497a438d91247fbf 6559 main/binary-iphoneos-arm64e/Packages
- 2879e12515664d74bc14069c0b077758 1941 main/binary-iphoneos-arm64e/Packages.gz
+ dfa795ebee5181754334fd158c072bbe 1941 main/binary-iphoneos-arm64e/Packages.gz
  64d0780bfacfbf2a08cb67e7a07a497e 1989 main/binary-iphoneos-arm64e/Packages.bz2
 SHA256:
  674a7e7e1f55e1d6f26a0d9e2750d4995afc1b2673fb6287e013e70331ef901f 586 main/binary-iphoneos-arm/Packages
- d5958f99b8b7f989ebbf3c8071826f7bca336a2f3de12819227dacce91f6d971 418 main/binary-iphoneos-arm/Packages.gz
+ 0d5707c187d3ffd92c60481adad7c3d99938cdf5d5ae9b682659c32a8b6d9505 418 main/binary-iphoneos-arm/Packages.gz
  845c8d905ee98a31780ad325bbcca1fe72d4ff5a5111594c735e119a2e8455de 451 main/binary-iphoneos-arm/Packages.bz2
  7deb53e11f3ea479de8c25db61291dce22763be59165a9772446b32285e96934 6948 main/binary-iphoneos-arm64/Packages
- 6fda3516721c11f53192eb911bd3977bed76b4f5c6dd250ae5ab652059e963a1 2105 main/binary-iphoneos-arm64/Packages.gz
+ 924ab8f7a83301542437aff685295ea467d21892deaa7f69a702f91fe49e12ca 2105 main/binary-iphoneos-arm64/Packages.gz
  4180208052dee0044bbc40258e949bc3f9711a730e8b17e0b8bdff3a4a840f12 2129 main/binary-iphoneos-arm64/Packages.bz2
  245de79d0117d6f71dbad6f1c7346841529b8f5a08b06c951d45e7c74277eba3 6559 main/binary-iphoneos-arm64e/Packages
- 410651bea81c3f841b19a37684cdecfd6d731c15b31d06a2671d0b108802e38b 1941 main/binary-iphoneos-arm64e/Packages.gz
+ 340f9afc2609017ccae9c128711b461ff930a12176ddc3578c08acdbd4888d65 1941 main/binary-iphoneos-arm64e/Packages.gz
  8524a700dc10acb4ef33d8a23bbd78b27f3a8b70c0a3651dec01b43587f38efc 1989 main/binary-iphoneos-arm64e/Packages.bz2
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEBI6Ar8aSuHx9g1B1LogvfFfsOM0FAmsPRgAACgkQLogvfFfs
-OM0oIw//ehqrQ4f8lM4ioGj90YSbWoOryjxuubTO3S1m0HWq8O8xowr6jMA13X9H
-ZpBxmLa2xWACOqt95SNAZ/0P8mc2neoI3T2cLmLICsD1IutEmBHrdg3TQeuKsDqR
-AdxWJLJKNkAe/pN4PrQItUggFOlOVy621O2yIhpDNMOBBltfMmIv53GrnWNDlV6s
-1/8xYbl5SduiXsGGu3S7V3YW9NQ6GbSEyZC5SXSQBYHiULWCkvVLA8sB7pXiq+F6
-uDopyEqXurN8hwKPUgAUirLiEDoJVZ6bYwsVUE/JiPIC8y5UZUjIxPruUpNfU43K
-wt3RknfQnfOZOp8/c9qIWJNHnaLJx8V3j1XUTgHbaqzoy+sNHWiMiH3OyrN2yvRv
-ngDFyaBifks25rPwxj3iW8a4co9lg1S5PzBFDLhDik3PqcH6LIaHL1/fmcxAGP0L
-5Z9iGd7iUzPjbHFl5cFAI2JYzwIqNUeqaesA+zH/UL/wgSrD6etggcOO6Hhzp/nN
-7y5de4UqlBDo6e+Xieu+IvOwo4M/HnlLYBhiRlSkZePi13E2NiskfvEWwjNFxYQR
-JB/Lw9LupSb92tcR2WLwI0VsS4UtphohXwpTDbs1t147N0PO018/5DoNJCUm14W/
-yrLOqm27YlA/J6Im0dW7dcABgNijcLG0XapYIeBmPeyLxFLu90o=
-=N48b
+iQIzBAEBCgAdFiEEBI6Ar8aSuHx9g1B1LogvfFfsOM0FAmsQ4NIACgkQLogvfFfs
+OM1dKw/+KZ1bvA5+keSud9e52lAL9jQEq8rFlCJTWLgrKkDoaBUjVykiIaHepXKK
+srEuS7kdS4MYN4DnWu0qeuy+75TlqjNCBwP0ysg5nkvy69p9wcrDuvEp85kUcYF/
+2uoF+TCkoPqKy/swltNuwE+BT7uDzg+DzMwc2Jte6aIOxNTcIlvLzjF+edYFs/eM
+Nh5bUYqW9H1GvAvhIJ0ueTg1ylW7SJGEXGbodqQRGUeG46/QtSegeEGHZfaj0PpE
+1JsNqm7uQNDJ/Tj8dBOuwGBDT2f1Oih0hDH8QxDT7Ys5v3K4UyNqR7BINtC8E2WH
+RiEoSlP3LCmCEEEU3eelLxGlMJg7rzh0sbTmu8YSNjDXMDBivM/0n5WRqsx6hKVq
+21ey8qSG8ulJdv1BoqgkXY1g65ddtwVU71v396xJ/5IdwQkhdmqMEgPsLBC5vGrp
+FVCTofLPoKMryalC4a4KjVj/RkI9AgpfiJWWDPrKUj7qN4NYDH9sorQXyG/Xcnfl
+YvIDpkSkHFPK4SZxnzvju3a/t/o2RcNE/SGv4L20lbnLPfyLLHM1rS1bmaGGd+Kz
+nmtVOLDImRIyWHyU4TnndIIMOwrrD2MGgvjrjdtGFKfTticb4Cl9KkB3VQusxTqV
+q91NNpkv/DHmQclmHYBmnT61MDYWO/xvtk8Zt6T0h1rHYzD6Pdo=
+=EL1y
 -----END PGP SIGNATURE-----
