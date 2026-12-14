@@ -9,41 +9,41 @@ Codename: ios
 Components: main
 Description: 个人插件源，我的自定义插件和搬运插件，以及Procursus和Bingner的旧版rootful源的镜像
  Personal repo, containing my custom tweaks, ported tweaks, and mirrors of historic rootful Procursus and Bingner repositories.
-Date: Sun, 13 Dec 2026 18:47:46 +0000
+Date: Mon, 14 Dec 2026 20:21:44 +0000
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 MD5Sum:
  8ccd0eecbab8e02dc61f1e3f9cabc3e2 586 main/binary-iphoneos-arm/Packages
- 3ea06e3e2c9ac2ba47739fdeebd673b1 418 main/binary-iphoneos-arm/Packages.gz
+ 98dcd9d2d29da26cde9267b67d5b5627 418 main/binary-iphoneos-arm/Packages.gz
  ad394927501fda7b4181e9d3ed123922 451 main/binary-iphoneos-arm/Packages.bz2
  36fd4768581ac03d80f18c0bc1816aec 6948 main/binary-iphoneos-arm64/Packages
- 84ad313af2351e0c04b2d396d10754ed 2105 main/binary-iphoneos-arm64/Packages.gz
+ 91541a295e863b142c4e1e8fbc0e368f 2105 main/binary-iphoneos-arm64/Packages.gz
  a399f4dbba0a739ee5e713b373f277f3 2129 main/binary-iphoneos-arm64/Packages.bz2
  02595d0f09de5a5d497a438d91247fbf 6559 main/binary-iphoneos-arm64e/Packages
- aeb30429c12d76c9a9a4500e6031be49 1941 main/binary-iphoneos-arm64e/Packages.gz
+ 1d3509f2312725992989e35dd39a5f16 1941 main/binary-iphoneos-arm64e/Packages.gz
  64d0780bfacfbf2a08cb67e7a07a497e 1989 main/binary-iphoneos-arm64e/Packages.bz2
 SHA256:
  674a7e7e1f55e1d6f26a0d9e2750d4995afc1b2673fb6287e013e70331ef901f 586 main/binary-iphoneos-arm/Packages
- aefc18825808b666d0438a135c64ee482cbe9ea481fef0e134d19c84932d88d0 418 main/binary-iphoneos-arm/Packages.gz
+ 698eaf67f42aa2ad3eca6dc065d76518e199c217d413ea16bb90d2074f48b133 418 main/binary-iphoneos-arm/Packages.gz
  845c8d905ee98a31780ad325bbcca1fe72d4ff5a5111594c735e119a2e8455de 451 main/binary-iphoneos-arm/Packages.bz2
  7deb53e11f3ea479de8c25db61291dce22763be59165a9772446b32285e96934 6948 main/binary-iphoneos-arm64/Packages
- 3c6eaca84d3633ca1d68a09a77d51d65f521152e3f24ffb1f7c0a238da4d3044 2105 main/binary-iphoneos-arm64/Packages.gz
+ 07401aedcf77ecc1c4870985d325d47e242974187ba6949c8b5b4d19e99e193c 2105 main/binary-iphoneos-arm64/Packages.gz
  4180208052dee0044bbc40258e949bc3f9711a730e8b17e0b8bdff3a4a840f12 2129 main/binary-iphoneos-arm64/Packages.bz2
  245de79d0117d6f71dbad6f1c7346841529b8f5a08b06c951d45e7c74277eba3 6559 main/binary-iphoneos-arm64e/Packages
- 266cec98789d7faab049c242528bf3846396a7082d38b244dbc49c62218a24c2 1941 main/binary-iphoneos-arm64e/Packages.gz
+ ba1baf5dc270d5b27b35c65c47de44f90a1a7e7b5bfe7d06369bd45834c1f57f 1941 main/binary-iphoneos-arm64e/Packages.gz
  8524a700dc10acb4ef33d8a23bbd78b27f3a8b70c0a3651dec01b43587f38efc 1989 main/binary-iphoneos-arm64e/Packages.bz2
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEBI6Ar8aSuHx9g1B1LogvfFfsOM0FAmse6FIACgkQLogvfFfs
-OM1ibg//ZpTNoj1sNvz3se6pbbYjNlMMRKTUH0nG3mGZCieytbC6/sy/YFmS/fqB
-lgArEEn+UUrD3+Jp9SrngVC0Pw/Rl0DMVWnO14xBGKcDNx6LcXu6dRze2otlszrD
-/bn9I6U3Moid6nZ0BULzhrc3nZNbguvi/SSRfmlkD7lXHanDz1oOF9SrvQ3Gfa8J
-PbBo+dZ+JDZk8pBIM3Yayhu3DwtbRJbNvY/qXi4DaLcHpgldnoFFd1WJtVZogTUX
-j/5PD6QWU0sc4OtB/n/fwRrlRUzzHCpmEXgphTH6FOaksB+AaabjFZji2EOLHSh4
-BCnOL+PUUj1GqN7xzNsE2uhzRnzea1eTK2jRWssoJa3xxBDhqCm3TczXenbXHTWo
-BblYysUzFehMAlHix1YJ3iSUxwTz0Nfzt4LLzZVRK6tnrWo67rvAZh0nrnZ1yUrs
-XR0QL8KVGhlAbb97FHbDK/OnVNb2NHLHQjaHy9Tapz/aW+okBHaWvKjZUjgwhoFL
-YlsB79/kDnf3e9Z9wTqj9oWDWsGGcVL3aJ/Rg5vK9ZsvAd4Tmd78SepSwCWDRcxe
-/GaOTZ0CVGEuYK35RA5HGII9LzV3LTdTyJmiPnTAUAr1hT6TPd84HfhQUQZQzve1
-tD7fkVKK+Q9CrbYOUkK5UcI7izF+CCSDP1F1j3QtqYXf7DxbyPs=
-=LGR4
+iQIzBAEBCgAdFiEEBI6Ar8aSuHx9g1B1LogvfFfsOM0FAmsgT9gACgkQLogvfFfs
+OM00XA//XTNUQmaTDitORx8S/2+gG5FTJzBj9gW/xovWu7JU/NyDa7+/zx6V7HHm
+pmpOWzPqBubehIETimpCcn3dbuCZ9qXwa+YVxFW022OvqqAR2+HbRtpgcC98X6c5
+doL82/xcqwyE1G6PkaaKk0PhmsG6ZVZ1K1UgIAncaf0/9ZZ9OB5Ua3Cu9GaHz4He
+tD1jmTm9EpbME2AU4OCQRGKnhaK+rB5EKGv90U4+nS0tu7RC28qit127Sup42/vy
+TH6CaqTL7Ha3fqaq4iy75zDXnh/l4HDpPrEBdFeDiNGa12r2xhQajNO0djPKE1d8
+uK6h9C3c74ToOPpXliDisdfzOXClYxeOJM+/gB7yaYLcZdK+DWONGPcHpPOMb+xg
+YjasfNyU9ojK28eRLvRFiR3uGA1Hvgt7BOH0jWknNtGbmPFcTk0V5lYtZCldzDlb
+aZ0ePsAnB7mKOalZhPa0NuknJMRwSgvNcnm1gx3EU/hpufup8r1YroFYZzo8eTV5
+iKVjVS/FDcv3zBT1+l9VJ30ejw6oitH5Xvx+BW1mJtGv8rh1heE7hDrYLzDOChC9
+jUYP9xZC6Poub5RMW+lT86K859uBQCqpN+IuQPQnfMUIGG5/971mKvWvJO/0VdYO
+Fjb/YNts27Fjn+e22igZ8AeFVx89TbtoqF1UryFTSJMP4nxD2lI=
+=vfUN
 -----END PGP SIGNATURE-----
