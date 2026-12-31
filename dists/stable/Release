@@ -6,25 +6,25 @@ Codename: ios
 Components: main
 Description: 个人插件源，我的自定义插件和搬运插件，以及Procursus和Bingner的旧版rootful源的镜像
  Personal repo, containing my custom tweaks, ported tweaks, and mirrors of historic rootful Procursus and Bingner repositories.
-Date: Wed, 30 Dec 2026 11:30:32 +0000
+Date: Thu, 31 Dec 2026 11:53:17 +0000
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 MD5Sum:
  8ccd0eecbab8e02dc61f1e3f9cabc3e2 586 main/binary-iphoneos-arm/Packages
- 22f90cea18ee78db972db6a8342244af 418 main/binary-iphoneos-arm/Packages.gz
+ 830ca1cbfb01cddfb1a02af243157192 418 main/binary-iphoneos-arm/Packages.gz
  ad394927501fda7b4181e9d3ed123922 451 main/binary-iphoneos-arm/Packages.bz2
  36fd4768581ac03d80f18c0bc1816aec 6948 main/binary-iphoneos-arm64/Packages
- 63aab6088ca5752416db2802ff1ae29a 2105 main/binary-iphoneos-arm64/Packages.gz
+ e25f70801bf047d42db68c2cfda4986b 2105 main/binary-iphoneos-arm64/Packages.gz
  a399f4dbba0a739ee5e713b373f277f3 2129 main/binary-iphoneos-arm64/Packages.bz2
  02595d0f09de5a5d497a438d91247fbf 6559 main/binary-iphoneos-arm64e/Packages
- 28cdb2936f5c02f41db9ed0f32a17d19 1941 main/binary-iphoneos-arm64e/Packages.gz
+ 6696793e106b41576235a76ddcc90bcf 1941 main/binary-iphoneos-arm64e/Packages.gz
  64d0780bfacfbf2a08cb67e7a07a497e 1989 main/binary-iphoneos-arm64e/Packages.bz2
 SHA256:
  674a7e7e1f55e1d6f26a0d9e2750d4995afc1b2673fb6287e013e70331ef901f 586 main/binary-iphoneos-arm/Packages
- 3c03b1e7b02719afed5bbc1d799be10647eac3eed9349e3ccdf29bfe92d09f36 418 main/binary-iphoneos-arm/Packages.gz
+ 7d2ca5a44cf5274c24ad3e47e466bb6d8f9a57b8b2d24005807d46b11609ec77 418 main/binary-iphoneos-arm/Packages.gz
  845c8d905ee98a31780ad325bbcca1fe72d4ff5a5111594c735e119a2e8455de 451 main/binary-iphoneos-arm/Packages.bz2
  7deb53e11f3ea479de8c25db61291dce22763be59165a9772446b32285e96934 6948 main/binary-iphoneos-arm64/Packages
- 7bb66cf7d94c544b1352edc7bc15b6443434e7188b10fc421f7f3e190da4770a 2105 main/binary-iphoneos-arm64/Packages.gz
+ 81c1efe4556c070f4871ee0c3ca7ccf5b3ed56684526be1724aae9db154d0e12 2105 main/binary-iphoneos-arm64/Packages.gz
  4180208052dee0044bbc40258e949bc3f9711a730e8b17e0b8bdff3a4a840f12 2129 main/binary-iphoneos-arm64/Packages.bz2
  245de79d0117d6f71dbad6f1c7346841529b8f5a08b06c951d45e7c74277eba3 6559 main/binary-iphoneos-arm64e/Packages
- 7b57a787dcc791cc77c52d5dc10e6cc55708eae6ada3f084e9532cc4d09cfd3d 1941 main/binary-iphoneos-arm64e/Packages.gz
+ 99351816907ac8aadcd1d6afc7287f939c4e5e9df858635dcdb26692f09e9732 1941 main/binary-iphoneos-arm64e/Packages.gz
  8524a700dc10acb4ef33d8a23bbd78b27f3a8b70c0a3651dec01b43587f38efc 1989 main/binary-iphoneos-arm64e/Packages.bz2
